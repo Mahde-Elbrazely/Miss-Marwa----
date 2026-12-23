@@ -1,182 +1,65 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ولي الأمر</title>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#071525">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cairo:wght@700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh;background:linear-gradient(180deg,#071525,#0c2a4a,#071525);font-family:'Cairo';color:white;padding:12px;text-align:center}
-.box{max-width:420px;margin:auto}
-.parent-top{text-align:right;font-family:'Amiri';font-size:24px;font-weight:700;color:#FFD700;min-height:28px}
-.crown{font-size:46px;animation:crownMove 2s ease-in-out infinite}
-@keyframes crownMove{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-10px) rotate(8deg) scale(1.15)}}
-.title{font-family:'Cinzel Decorative';font-size:clamp(22px,7vw,30px);font-weight:900;background:linear-gradient(90deg,#FFD700,#FFEA8A,#FF6EC7,#20ceff,#FFD700);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3s linear infinite}
-@keyframes shine{to{background-position:200% center}}
-.subtitle{font-family:'Cinzel Decorative';color:#20ceff;letter-spacing:3px;margin:6px 0 16px;font-size:12px}
-.banner{background:transparent;border:2px solid #FFD700;box-shadow:0 0 18px rgba(255,215,0,0.35);color:#FFD700;padding:12px;border-radius:18px;font-weight:900;margin-bottom:14px;font-size:16px}
-.welcome{background:transparent;border:2px solid #FFD700;box-shadow:0 0 18px rgba(255,215,0,0.35);border-radius:20px;padding:16px;margin-bottom:14px}
-.welcome h2{color:#FFD700;font-size:19px}
-.welcome p{color:#FFD700;font-size:13px}
-.card{background:transparent;border:2px solid #20ceff;box-shadow:0 0 18px rgba(32,206,255,0.30);border-radius:20px;padding:16px;display:flex;justify-content:space-between;margin-bottom:12px;color:#20ceff}
-.card b{color:#20ceff;font-size:19px}
-.card.gold{border:2px solid #FFD700;box-shadow:0 0 18px rgba(255,215,0,0.35);color:#FFD700}
-.card.gold b{color:#FFD700}
-.card.pink{border:2px solid #FF6EC7;box-shadow:0 0 18px rgba(255,110,199,0.35);color:#FF6EC7}
-.card.pink b{color:#FF6EC7}
-.note{background:transparent;border:2px solid #FFD700;box-shadow:0 0 18px rgba(255,215,0,0.35);color:#FFD700;border-radius:20px;padding:16px;text-align:right;font-weight:700;margin-bottom:14px;font-size:14px}
-.pdf-card{background:transparent;border:2px solid #FFD700;box-shadow:0 0 18px rgba(255,215,0,0.35);border-radius:20px;padding:18px;cursor:pointer;margin-bottom:12px}
-.pdf-card h2{color:#FFD700;font-size:19px}
-.pdf-card p{color:#FFD700}
-.miss-number{background:transparent;border:2px solid #FF6EC7;box-shadow:0 0 18px rgba(255,110,199,0.35);border-radius:20px;padding:14px;margin-bottom:12px}
-.miss-number h3{color:#FF6EC7}
-.miss-number a{color:#FF6EC7;font-size:22px;font-weight:900;text-decoration:none;direction:ltr;display:block}
-button{width:100%;padding:14px;border:0;border-radius:14px;font-size:16px;font-weight:900;font-family:'Cairo';cursor:pointer;color:white;margin-bottom:10px}
-.sheet{background:#0F9D58}
-.whats{background:#25D366}
-.donate{background:#FFD700;color:#071525}
-.back{background:transparent;border:2px solid #FF6EC7;color:#FF6EC7}
-input{width:100%;padding:12px;border-radius:12px;border:2px solid #FFD700;background:transparent;color:#FFD700;margin:6px 0 10px;text-align:center;font-size:15px}
-input::placeholder{color:rgba(255,215,0,0.6)}
-.pay-box{background:transparent;border:2px solid #00FF88;box-shadow:0 0 18px rgba(0,255,136,0.30);border-radius:16px;padding:12px;margin:10px 0;text-align:right}
-.pay-box label{display:flex;align-items:center;gap:10px;font-weight:900;color:#00FF88;font-size:16px}
-.pay-box input[type="checkbox"]{width:22px;height:22px;margin:0;accent-color:#00FF88}
-.pay-box input[type="number"]{margin-top:10px;border-color:#00FF88;color:#00FF88}
-.pay-box input::placeholder{color:rgba(0,255,136,0.6)}
-#payMsg{color:#00FF88 !important}
-</style>
-</head>
-<body>
-<div class="box">
-<div class="parent-top" id="parentTop">-</div>
-<div class="crown">👑</div>
-<div class="title">Queen Of English<br>Miss Marwa</div>
-<div class="subtitle">✦ MISS MARWA ✦</div>
-<div class="banner" id="centerBanner">سنتر: -</div>
-<div class="welcome"><h2 id="welcomeName">أهلاً بيك</h2><p>متابعة مستوى ابنك / بنتك أول بأول</p></div>
-<div class="card"><span>📅 الحضور</span><b id="att">-</b></div>
-<div class="card gold"><span>📖 تسميع الكلمات</span><b id="vocab">-</b></div>
-<div class="card pink"><span>📝 الامتحان</span><b id="exam">-</b></div>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ولي الأمر</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#071525"><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cairo:wght@700;900&family=Amiri:wght@700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}body{min-height:100vh;background:linear-gradient(180deg,#071525,#0c2a4a,#071525);font-family:'Cairo';color:white;padding:12px;text-align:center}.box{max-width:420px;margin:auto}.parent-top{text-align:right;font-family:'Amiri';font-size:24px;font-weight:700;color:#FFD700;min-height:28px}.crown{font-size:46px;animation:crownMove 2s ease-in-out infinite}@keyframes crownMove{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-10px) rotate(8deg) scale(1.15)}}.title{font-family:'Cinzel Decorative';font-size:clamp(22px,7vw,30px);font-weight:900;background:linear-gradient(90deg,#FFD700,#FFEA8A,#FF6EC7,#20ceff,#FFD700);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3s linear infinite}@keyframes shine{to{background-position:200% center}}.subtitle{font-family:'Cinzel Decorative';color:#20ceff;letter-spacing:3px;margin:6px 0 16px;font-size:12px}.banner{background:transparent;border:2px solid #FFD700;box-shadow:0 0 18px rgba(255,215,0,.35);color:#FFD700;padding:12px;border-radius:18px;font-weight:900;margin-bottom:14px}.welcome{background:transparent;border:2px solid #FFD700;border-radius:20px;padding:16px;margin-bottom:14px}.welcome h2{color:#FFD700;font-size:19px}.welcome p{color:#FFD700;font-size:13px}.card{background:transparent;border:2px solid #20ceff;border-radius:20px;padding:16px;display:flex;justify-content:space-between;margin-bottom:12px;color:#20ceff}.card b{font-size:19px}.card.gold{border-color:#FFD700;color:#FFD700}.card.pink{border-color:#FF6EC7;color:#FF6EC7}.card.green{border-color:#00FF88;color:#00FF88}.history{text-align:right;background:transparent;border:2px solid #20ceff;border-radius:20px;padding:16px;margin-bottom:14px;font-size:14px}.history h3{color:#FFD700;margin-bottom:10px}.history div{border-bottom:1px solid rgba(255,255,255,.2);padding:8px 0}.note{background:transparent;border:2px solid #FFD700;color:#FFD700;border-radius:20px;padding:16px;text-align:right;font-weight:700;margin-bottom:14px}.pdf-card{background:transparent;border:2px solid #FFD700;border-radius:20px;padding:18px;cursor:pointer;margin-bottom:12px}.pdf-card h2,.pdf-card p{color:#FFD700}.miss-number{background:transparent;border:2px solid #FF6EC7;border-radius:20px;padding:14px;margin-bottom:12px}.miss-number h3{color:#FF6EC7}.miss-number a{color:#FF6EC7;font-size:22px;font-weight:900;text-decoration:none;direction:ltr;display:block}button{width:100%;padding:14px;border:0;border-radius:14px;font-size:16px;font-weight:900;font-family:'Cairo';cursor:pointer;color:white;margin-bottom:10px}.sheet{background:#0F9D58}.whats{background:#25D366}.donate{background:#FFD700;color:#071525}.back{background:transparent;border:2px solid #FF6EC7;color:#FF6EC7}input{width:100%;padding:12px;border-radius:12px;border:2px solid #FFD700;background:transparent;color:#FFD700;margin:6px 0 10px;text-align:center}input::placeholder{color:rgba(255,215,0,.6)}.pay-box{background:transparent;border:2px solid #00FF88;border-radius:16px;padding:12px;margin:10px 0;text-align:right}.pay-box label{display:flex;align-items:center;gap:10px;font-weight:900;color:#00FF88}.pay-box input[type=checkbox]{width:22px;height:22px;margin:0;accent-color:#00FF88}.pay-box input[type=number]{margin-top:10px;border-color:#00FF88;color:#00FF88}#payMsg{color:#00FF88}</style></head><body><div class="box"><div class="parent-top" id="parentTop">-</div><div class="crown">👑</div><div class="title">Queen Of English<br>Miss Marwa</div><div class="subtitle">✦ MISS MARWA ✦</div><div class="banner" id="centerBanner">سنتر: -</div><div class="welcome"><h2 id="welcomeName">أهلاً بيك</h2><p>متابعة مستوى ابنك / بنتك أول بأول</p></div>
+<div class="card"><span>📅 الحضور</span><b id="att">-</b></div><div class="card gold"><span>📖 تسميع الكلمات</span><b id="vocab">-</b></div><div class="card pink"><span>📝 الامتحان</span><b id="exam">-</b></div><div class="card green"><span>💰 تم الدفع</span><b id="paid">-</b></div>
 <div class="note">💬 ملاحظة ميس مروه:<br><span id="note">-</span></div>
-
-<div id="missEdit" style="display:none;background:transparent;border:2px dashed #FFD700;border-radius:20px;padding:16px;margin-bottom:14px;text-align:right">
-<h3 style="color:#FFD700;margin-bottom:12px">✏️ تعديل درجات - للميس / Assistant فقط</h3>
-<label style="color:#FFD700">كود الطالب</label>
-<input id="editCode" placeholder="اكتب كود الطالب">
-<label style="color:#FFD700">الحضور</label>
-<input id="editAtt" placeholder="اكتب الحضور">
-<label style="color:#FFD700">التسميع</label>
-<input id="editVocab" placeholder="اكتب درجة التسميع">
-<label style="color:#FFD700">الامتحان</label>
-<input id="editExam" placeholder="اكتب درجة الامتحان">
-<label style="color:#FFD700">ملاحظة الميس</label>
-<input id="editNote" placeholder="اكتب ملاحظة">
-<div class="pay-box">
-<label><input type="checkbox" id="paidCheck"> ✅ تم دفع المبلغ</label>
-<input id="payAmount" type="number" placeholder="اكتب كام - مثلا 500">
-<button onclick="savePayment()" style="background:#00FF88;color:#071525;margin:0">💰 حفظ الدفع في الشيت</button>
-<p id="payMsg" style="font-size:12px;margin-top:6px"></p>
-</div>
-<button onclick="saveMissEdit()" style="background:#0F9D58">💾 حفظ وفتح الشيت</button>
-</div>
-
-<div class="pdf-card" onclick="location.href='page9.html'"><h2>📄 أوراق الـ PDF</h2><p>ملازم و أوراق الشرح لابنك</p></div>
-<div class="miss-number"><h3>📞 رقم ميس مروه</h3><a href="tel:+2015551776367">01555 177 6367</a></div>
-<button class="sheet" id="sheetBtn" style="display:none" onclick="openSheet()">📊 فتح الشيت - Miis-Marwa.Sheet</button>
-<button class="whats" onclick="window.open('https://wa.me/2015551776367','_blank')">💬 واتساب ميس مروه</button>
-<button class="donate" onclick="alert('للتبرع / الزكاة: فودافون كاش 015551776367 ❤️')">❤️ التبرعات / الزكاة</button>
-<button id="installBtn" style="background:#FFD700;color:#071525">📲 تثبيت التطبيق</button>
-<button class="back" onclick="goBackParent()">رجوع ⬅</button>
-<button onclick="localStorage.clear();location.href='index.html';" style="background:transparent;border:2px solid #FF6EC7;color:#FF6EC7">تسجيل خروج 🔒</button>
-<div style="margin-top:18px;font-size:12px;color:#8cb4cc">Mahde Elbrazely • منصة ميس مروه التعليمية • © 2027</div>
-</div>
-
+<div class="history"><h3>📋 كل المتابعة</h3><div id="history">جار التحميل...</div></div>
+<div id="missEdit" style="display:none;background:transparent;border:2px dashed #FFD700;border-radius:20px;padding:16px;margin-bottom:14px;text-align:right"><h3 style="color:#FFD700;margin-bottom:12px">✏️ تعديل درجات - للميس / Assistant فقط</h3><label style="color:#FFD700">كود الطالب</label><input id="editCode" placeholder="اكتب كود الطالب"><label style="color:#FFD700">الحضور</label><input id="editAtt" placeholder="حاضر / غايب"><label style="color:#FFD700">التسميع</label><input id="editVocab" placeholder="اكتب درجة التسميع"><label style="color:#FFD700">الامتحان</label><input id="editExam" placeholder="اكتب درجة الامتحان"><label style="color:#FFD700">ملاحظة الميس</label><input id="editNote" placeholder="اكتب ملاحظة"><div class="pay-box"><label><input type="checkbox" id="paidCheck"> ✅ تم دفع المبلغ</label><input id="payAmount" type="number" placeholder="اكتب كام - مثلا 500"><button onclick="savePayment()" style="background:#00FF88;color:#071525;margin:0">💰 حفظ الدفع في Grades</button><p id="payMsg" style="font-size:12px;margin-top:6px"></p></div><button onclick="saveMissEdit()" style="background:#0F9D58">💾 حفظ في Grades</button><p id="saveMsg" style="color:#7CFC00;font-weight:900"></p></div>
+<div class="pdf-card" onclick="location.href='page9.html'"><h2>📄 أوراق الـ PDF</h2><p>ملازم و أوراق الشرح لابنك</p></div><div class="miss-number"><h3>📞 رقم ميس مروه</h3><a href="tel:+2015551776367">01555 177 6367</a></div><button class="sheet" id="sheetBtn" style="display:none" onclick="openSheet()">📊 فتح الشيت</button><button class="whats" onclick="window.open('https://wa.me/2015551776367','_blank')">💬 واتساب ميس مروه</button><button class="donate" onclick="alert('للتبرع / الزكاة: فودافون كاش 015551776367 ❤️')">❤️ التبرعات / الزكاة</button><button id="installBtn" style="background:#FFD700;color:#071525">📲 تثبيت التطبيق</button><button class="back" onclick="goBackParent()">رجوع ⬅</button><button onclick="localStorage.clear();location.href='index.html'" style="background:transparent;border:2px solid #FF6EC7;color:#FF6EC7">تسجيل خروج 🔒</button><div style="margin-top:18px;font-size:12px;color:#8cb4cc">Mahde Elbrazely • منصة ميس مروه التعليمية • © 2027</div></div>
 <script>
 const SHEET_ID="1GJghp2MmvewQVUjcrneYIN1uD-QvOOFbl_kT0vW71Yw";
-const SCRIPT_URL="https://script.google.com/macros/s/AKfycbwrhsap9K_Hm_n9MTGD_tcJaQgUpZCmYQjZniN3XphY8LphaQTD1MNQIkFaPiB2OPMv/exec";
+const SCRIPT_URL="https://script.google.com/macros/s/AKfycbyRzKMyaeB-c9di4GYmUZ7fopv5k7Jlt3TFg2a8izFRH7n7XGlr9kMbKqxg3vU29maj/exec";
+const TAB="Grades";
 let isMiss=(localStorage.getItem('type')=='miss'||localStorage.getItem('type')=='assistant');
-
-function goBackParent(){
-  if(isMiss) location.href='page10.html';
-  else if(localStorage.getItem('type')) location.href='page5.html';
-  else location.href='index.html';
-}
-
-if(isMiss){
-  document.getElementById('missEdit').style.display='block';
-  document.getElementById('sheetBtn').style.display='block';
-  document.getElementById('parentTop').textContent='وضع الميس - تعديل درجات';
-  document.getElementById('welcomeName').textContent='أهلاً ميس مروه - بتعدلي درجات الطلاب';
-}
-
-async function getSheet(name){
-  let r=await fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:json&sheet=${name}&t=${Date.now()}`);
-  let t=await r.text();
-  return JSON.parse(t.substring(47,t.length-2)).table.rows;
-}
-
+function normCode(s){return (s||'').toString().trim().toUpperCase().replace(/^P/,'');}
+function normType(s){return (s||'').toString().trim().replace(/^ال/,'');}
+function goBackParent(){location.href=isMiss?'page10.html':'page5.html';}
+if(isMiss){document.getElementById('missEdit').style.display='block';document.getElementById('sheetBtn').style.display='block';document.getElementById('parentTop').textContent='وضع الميس - تعديل درجات';document.getElementById('welcomeName').textContent='أهلاً ميس مروه';document.getElementById('history').textContent='اكتبي كود طالب واحفظي، وولي الأمر هيشوفه';}
+async function getSheet(name){let r=await fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:json&sheet=${name}&t=${Date.now()}`);let t=await r.text();return JSON.parse(t.substring(47,t.length-2)).table.rows;}
 async function loadParent(){
-  document.getElementById('centerBanner').textContent='سنتر: '+(localStorage.getItem('center')||'-');
-  let code=(localStorage.getItem('code')||'').trim();
-  if(!code||isMiss) return;
-  try{
-    let rows=await getSheet('Students');
-    rows.forEach(r=>{
-      if(r.c[0]?.v?.toString().trim()==code){
-        let name=r.c[1]?.v||'-';
-        let center=r.c[2]?.v||localStorage.getItem('center')||'-';
-        document.getElementById('parentTop').textContent=name+' • ولي أمر';
-        document.getElementById('welcomeName').textContent='أهلاً '+name;
-        document.getElementById('centerBanner').textContent='سنتر: '+center;
-        localStorage.setItem('center',center);
-      }
-    });
-    let sc=code.replace(/^P/i,'');
-    let grows=await getSheet('Grades');
-    grows.forEach(r=>{
-      if(r.c[0]?.v?.toString().trim()==sc){
-        document.getElementById('att').textContent=r.c[1]?.v||'-';
-        document.getElementById('vocab').textContent=r.c[2]?.v||'-';
-        document.getElementById('exam').textContent=r.c[3]?.v||'-';
-        document.getElementById('note').textContent=r.c[4]?.v||'-';
-      }
-    });
-  }catch(e){
-    alert('مش قادر يقرا الشيت، اتأكد ان الشيت معمول مشاركة لأي حد معاه اللينك');
-  }
+ let code=localStorage.getItem('code')||'';if(!code||isMiss)return;
+ try{
+  let students=await getSheet('Students');
+  students.forEach(r=>{if(normCode(r.c[0]?.v)==normCode(code)){
+   let name=r.c[1]?.v||'-',center=r.c[2]?.v||'-',stage=r.c[3]?.v||'',grade=r.c[4]?.v||'';
+   document.getElementById('parentTop').textContent=name+' • ولي أمر';
+   document.getElementById('welcomeName').textContent='أهلاً '+name;
+   document.getElementById('centerBanner').textContent='سنتر: '+center;
+   localStorage.setItem('studentName',name);localStorage.setItem('center',center);
+   localStorage.setItem('stage',stage);localStorage.setItem('grade',grade);
+  }});
+  let rows=await getSheet(TAB),html='';
+  rows.forEach(row=>{if(normCode(row.c[0]?.v)!=normCode(code))return;
+   let date=row.c[1]?.f||row.c[1]?.v||'',type=row.c[2]?.v||'',details=row.c[3]?.v||'',grade=row.c[4]?.v||'',note=row.c[5]?.v||'',paid=row.c[6]?.v||'';
+   if(normType(type)=='حضور')document.getElementById('att').textContent=grade;
+   if(normType(type)=='تسميع')document.getElementById('vocab').textContent=grade;
+   if(normType(type)=='امتحان')document.getElementById('exam').textContent=grade;
+   if(paid)document.getElementById('paid').textContent=paid+(details?' - '+details:'');
+   if(note)document.getElementById('note').textContent=note;
+   html+=`<div><b>${date}</b> - ${type} ${details}: <b>${grade}</b>${note?'<br>💬 '+note:''}${paid?'<br>💰 '+paid:''}</div>`;
+  });
+  document.getElementById('history').innerHTML=html||'لسه مفيش حاجة متسجلة في Grades';
+ }catch(e){document.getElementById('history').textContent='مش قادر يقرا Grades، اتأكد ان التاب موجود والشيت مشاركة لأي حد معاه اللينك';}
 }
 loadParent();
-
+async function postScore(code,type,details,grade,note,paid){await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'add',sheet:TAB,code:code,type:type,details:details||'',grade:grade,note:note||'',paid:paid||''})});}
+async function saveMissEdit(){
+ let c=document.getElementById('editCode').value.trim().toUpperCase();if(!c){alert('اكتبي كود الطالب الأول');return;}
+ let att=editAtt.value.trim(),vocab=editVocab.value.trim(),exam=editExam.value.trim(),note=editNote.value.trim();
+ saveMsg.textContent='جار الحفظ في Grades...';
+ if(att)await postScore(c,'الحضور','',att,note);
+ if(vocab)await postScore(c,'التسميع','',vocab,note);
+ if(exam)await postScore(c,'الامتحان','',exam,note);
+ if(!att&&!vocab&&!exam&&note)await postScore(c,'الملاحظة','','',note);
+ saveMsg.textContent='✅ اتحفظ في Grades';
+}
 async function savePayment(){
-  let code=document.getElementById('editCode').value.trim();
-  let amount=document.getElementById('payAmount').value.trim();
-  let paid=document.getElementById('paidCheck').checked?"تم الدفع":"لم يتم";
-  if(!code||!amount){alert('اكتب كود الطالب والمبلغ الأول');return;}
-  document.getElementById('payMsg').textContent='جار الحفظ...';
-  await fetch(SCRIPT_URL+"?action=payment&code="+encodeURIComponent(code)+"&amount="+encodeURIComponent(amount)+"&paid="+encodeURIComponent(paid),{mode:'no-cors'});
-  document.getElementById('payMsg').textContent='✅ اتحفظ في الشيت: '+amount+' جنيه - '+paid;
+ let code=editCode.value.trim().toUpperCase(),amount=payAmount.value.trim(),paid=paidCheck.checked?'تم الدفع ✅':'لم يتم الدفع ❌';
+ if(!code||!amount){alert('اكتب كود الطالب والمبلغ الأول');return;}
+ payMsg.textContent='جار الحفظ...';
+ await postScore(code,'المصاريف',amount+' جنيه','','',paid);
+ payMsg.textContent='✅ اتحفظ في Grades: '+amount+' جنيه - '+paid;
 }
-
-function saveMissEdit(){
-  let c=document.getElementById('editCode').value.trim().replace(/^P/i,'');
-  window.open('https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/edit','_blank');
-  alert('عدلي القيم دي في تاب Grades في الصف اللي كوده '+c);
-}
-
-function openSheet(){
-  window.open('https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/edit','_blank');
-}
-
-if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
-let deferredPrompt;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;});
-document.getElementById('installBtn').addEventListener('click',async()=>{
-  if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;}
-  else alert('من كروم دوس الـ 3 نقط > Add to Home screen');
-});
-</script>
-</body>
-</html>
+function openSheet(){window.open('https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/edit','_blank');}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+let deferredPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;});
+installBtn.onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;}else alert('كروم: 3 نقط > Add to Home screen');};
+</script></body></html>
